@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Slide Presentations | Danish Haikel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+:root{--bg:#FFFFFF;--text:#111111;--muted:#6B6B6B;--line:#E7E7E4;--panel:#F6F6F4;--red:#E11A45;--font:"Inter",system-ui,-apple-system,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--text);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #111;outline-offset:3px;border-radius:4px}
+p,h1,h2,h3{margin:0}
+.col{max-width:1160px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);z-index:3}
+.top .col{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-weight:800;font-size:18px;letter-spacing:-.02em}
+.mark span{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:#111;color:#fff;font-size:13px;font-weight:800}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px 30px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--text)}
+.hero .col{padding-block:72px 8px}
+.hero h1{font-weight:800;font-size:clamp(40px,6vw,64px);letter-spacing:-.04em;line-height:1}
+.lede{color:var(--muted);margin-top:14px;max-width:54ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:inherit;font-weight:600;font-size:15px;text-decoration:none;padding:11px 20px;border-radius:999px;border:1px solid #111;background:#111;color:#fff;cursor:pointer}
+.btn:hover{background:#333}
+.btn.ghost{background:transparent;color:#111}
+.btn.ghost:hover{background:var(--panel)}
+.btn.small{padding:8px 14px;font-size:14px}
+.gate{max-width:440px;display:flex;flex-direction:column;gap:14px;padding-block:48px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field span{font-weight:600;font-size:.9rem}
+.field input{font:inherit;font-size:1rem;color:var(--text);background:var(--bg);border:1px solid #D6D6D2;border-radius:8px;padding:13px 18px;width:100%}
+.rem{display:flex;gap:8px;align-items:center;font-size:.95rem}
+.rem input{accent-color:#111;width:18px;height:18px}
+.err{min-height:1.4em;font-weight:700;color:var(--red)}
+.bar2{display:flex;justify-content:flex-end;margin:32px 0 18px}
+.slist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.slist li{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;padding:20px 22px;border-radius:6px;border:1px solid var(--line);background:#fff}
+.slist li:hover{border-color:#111}
+.slist h3{font-size:1.2rem;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.slist .meta{color:var(--muted);font-size:.95rem}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px;margin-top:96px}
+@media (max-width:760px){nav ul{gap:2px 18px}.top .col{padding-block:14px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="col">
+    <a class="mark" href="/"><span>DH</span>Danish Haikel</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/profile">Profile</a></li>
+        <li><a href="/artikel">Articles</a></li>
+        <li><a href="/projects">Projects</a></li>
+        <li><a href="/games">Games</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="page-title">
+  <div class="col">
+    <h1 id="page-title">Slide Presentations</h1>
+    <p class="lede">Private. This page is locked and only opens with its own password.</p>
+  </div>
+</section>
+
+<div class="col">
+  <form class="gate" id="gate">
+    <label class="field"><span>Password</span>
+      <input id="pw" type="password" autocomplete="off" required>
+    </label>
+    <label class="rem"><input id="rem" type="checkbox"> Remember on this device</label>
+    <button class="btn" id="go" type="submit">Unlock</button>
+    <p class="err" id="err" role="alert"></p>
+  </form>
+
+  <div id="app" hidden>
+    <div class="bar2"><button class="btn ghost small" type="button" id="lockBtn">Lock</button></div>
+    <ul class="slist" id="list"></ul>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="col">Danish Haikel © 2026. All rights reserved.</div>
+</footer>
+
+<script id="vault" type="application/json">{"s": "3NNW177srMwPbCepQOyvuw==", "i": "Nt+luhxQ5CARla2a", "n": 600000, "c": "/ihmmw37G51QE7HIxgADrx36F2nwkeZEYVnmyxeNsT/recSMfjzPfEGyaGCgNtWmzumqYlwBov4jZGh7xaFDxjCSdJWKBekL7mOg1HyJf/v5JkfEemmgLDNyoCHWvh7+69Is74A/bO2RGg9dJ1vOd832Cvy6TSfVjgtsYXvRqbwAj3cdrJGE+wuWaFhavyILT/B1UqH+BjXlFqrT+N0Vy+d9E5SIvPwEImC0gAVKsKaGvEh2TzY6dLYE/QqXfne6YmdiAw=="}</script>
+<script>
+const $ = id => document.getElementById(id)
+const KEY = 'slides-pw'
+const u8 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0))
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+async function decrypt(pass){
+  const v = JSON.parse($('vault').textContent)
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pass), 'PBKDF2', false, ['deriveKey'])
+  const key = await crypto.subtle.deriveKey({name:'PBKDF2', salt:u8(v.s), iterations:v.n, hash:'SHA-256'}, base, {name:'AES-GCM', length:256}, false, ['decrypt'])
+  const plain = await crypto.subtle.decrypt({name:'AES-GCM', iv:u8(v.i)}, key, u8(v.c))
+  return JSON.parse(new TextDecoder().decode(plain))
+}
+async function unlockWith(pass, remember){
+  const data = await decrypt(pass)
+  if (remember) { try { localStorage.setItem(KEY, pass) } catch(_){} }
+  $('list').innerHTML = (data.items || []).map(a => `<li>
+      <div><h3>${esc(a.title)}</h3>${a.note ? `<p class="meta">${esc(a.note)}</p>` : ''}</div>
+      <a class="btn" href="${esc(a.link)}" target="_blank" rel="noopener">Open</a>
+    </li>`).join('')
+  $('gate').hidden = true; $('app').hidden = false
+}
+$('gate').addEventListener('submit', async e => {
+  e.preventDefault()
+  $('go').disabled = true; $('go').textContent = 'Unlocking...'; $('err').textContent = ''
+  try { await unlockWith($('pw').value, $('rem').checked) }
+  catch(_) { $('err').textContent = 'Wrong password. Check it and try again.' }
+  $('go').disabled = false; $('go').textContent = 'Unlock'
+})
+$('lockBtn').addEventListener('click', () => { try { localStorage.removeItem(KEY) } catch(_){} ; location.reload() })
+;(async () => { let s = null; try { s = localStorage.getItem(KEY) } catch(_){} ; if (s) { try { await unlockWith(s, false) } catch(_) { try { localStorage.removeItem(KEY) } catch(__){} } } })()
+</script>
+</body></html>
